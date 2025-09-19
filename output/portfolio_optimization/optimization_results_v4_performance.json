@@ -1,0 +1,125 @@
+{
+  "optimization_date": "2025-06-27T14:04:49.285171",
+  "version": "v4_performance_optimized",
+  "configuration": {
+    "assets": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "NVDA",
+      "META",
+      "TSLA",
+      "AVGO",
+      "JNJ",
+      "UNH",
+      "PFE",
+      "MRK",
+      "JPM",
+      "BAC",
+      "V",
+      "MA",
+      "WMT",
+      "PG",
+      "KO",
+      "PEP",
+      "XOM",
+      "CVX",
+      "BA",
+      "CAT",
+      "HON"
+    ],
+    "constraints": {
+      "budget": 1.0,
+      "cardinality": 12,
+      "min_weight": 0.02,
+      "max_weight": 0.15,
+      "sector_limit": 0.35,
+      "transaction_cost": 0.001
+    },
+    "optimization": {
+      "objective": "sharpe_ratio",
+      "risk_free_rate": 0.02,
+      "lookback_window": 504,
+      "expected_returns_method": "shrinkage",
+      "covariance_method": "ledoit_wolf",
+      "risk_aversion": 3.0
+    },
+    "solver": {
+      "adaptive_mode": "auto",
+      "num_reads": 200,
+      "discretization_bits": 2,
+      "early_stopping": true,
+      "parallel_workers": 4,
+      "circuit_optimization": true,
+      "warm_start": true,
+      "cache_solutions": true
+    },
+    "backtest": {
+      "start_date": "2018-01-01",
+      "end_date": "2020-12-30",
+      "initial_capital": 10000000,
+      "slippage": 0.0005,
+      "rebalance_frequency": "quarterly"
+    }
+  },
+  "optimization_results": {
+    "strategy": "hybrid",
+    "complexity": 80.0,
+    "sharpe_ratio": 2.2550433416584954,
+    "portfolio_return": 0.2708001974567444,
+    "portfolio_risk": 0.11121746213192102,
+    "active_assets": "9",
+    "computation_time": 33.37670588493347,
+    "weights": [
+      0.10777034272476517,
+      0.10777034272476517,
+      0.10777034272476517,
+      0.0,
+      0.0,
+      0.09904958450481281,
+      0.14655801642183106,
+      0.10777034272476517,
+      0.10777034272476517,
+      0.10777034272476517,
+      0.10777034272476517,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "performance_improvements": {
+    "speedup_vs_v3": 5.030753396133899,
+    "time_reduction": 80.12226159269716,
+    "sharpe_difference": -1.0275044592478788
+  },
+  "circuit_optimization": {
+    "variable_reduction": "0.0%",
+    "sparsity_improvement": "20.0%",
+    "symmetries_found": 0,
+    "original_problem_size": 40,
+    "optimized_problem_size": 40
+  },
+  "adaptive_summary": {
+    "hybrid": {
+      "count": 1,
+      "avg_sharpe": 2.2550433416584954,
+      "avg_time": 33.37670588493347
+    }
+  },
+  "backtest_results": {
+    "period": "2018-01-02 to 2020-12-30",
+    "total_return": 0.47513505411272516,
+    "cagr": 0.47972986000491846,
+    "sharpe_ratio": 1.9913407943325145,
+    "max_drawdown": -0.1080043249833009,
+    "volatility": 0.012447127404428965,
+    "final_value": 14751350.541127251
+  }
+}

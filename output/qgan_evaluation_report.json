@@ -1,0 +1,116 @@
+{
+  "statistical_similarity": {
+    "kl_divergence": 1.0350262264593624,
+    "kl_target_met": "False",
+    "wasserstein_distance": 0.004592267614409981,
+    "wasserstein_target_met": "True",
+    "js_divergence": 0.05782734134163852,
+    "correlation": 0.001415393984582462,
+    "ljungbox_pvalue": 0.02231233320292414,
+    "autocorrelation_similar": "False"
+  },
+  "financial_characteristics": {
+    "volatility_clustering": {
+      "real_garch_params": {
+        "omega": 4.8641636187711285e-06,
+        "alpha": 0.04999999721720645,
+        "beta": 0.9300000026153016,
+        "persistence": 0.9799999998325081
+      },
+      "generated_garch_params": {
+        "omega": 4.86567019215595e-06,
+        "alpha": 0.009999998104079252,
+        "beta": 0.9699999922155739,
+        "persistence": 0.9799999903196531
+      },
+      "parameter_similarity": {
+        "alpha_diff": 0.039999999113127196,
+        "beta_diff": 0.03999998960027229,
+        "persistence_diff": 9.512854948212635e-09
+      },
+      "volatility_clustering_captured": "True"
+    },
+    "tail_risk": {
+      "var_95": {
+        "real": -0.02176630449735089,
+        "generated": -0.022394420939460324,
+        "relative_error": 0.028857284532883384
+      },
+      "cvar_95": {
+        "real": -0.03522708565203757,
+        "generated": -0.025734039416958378,
+        "relative_error": 0.2694814532444895
+      },
+      "var_99": {
+        "real": -0.04344997860114709,
+        "generated": -0.026981525294582056,
+        "relative_error": 0.37902097622966985
+      },
+      "cvar_99": {
+        "real": -0.060897470600435454,
+        "generated": -0.02827452527663943,
+        "relative_error": 0.5357027968836977
+      },
+      "tail_index": {
+        "real": 0.3923484683325456,
+        "generated": 0.09933565429032967,
+        "relative_error": 0.7468177849336344
+      },
+      "tail_risk_captured": false
+    },
+    "leverage_effect": {
+      "volatility_asymmetry": {
+        "real_ratio": 0.9581767286113897,
+        "generated_ratio": 0.8438057271858156,
+        "ratio_diff": 0.1143710014255741
+      },
+      "gjr_garch": {
+        "real_leverage_param": 0.050000038922013657,
+        "generated_leverage_param": 0.06467360891963975,
+        "leverage_param_diff": 0.01467356999762609
+      },
+      "leverage_effect_captured": "True"
+    },
+    "moments": {
+      "mean": {
+        "real": 0.0005392900504933322,
+        "generated": 0.0005392900504933324,
+        "relative_error": 4.0208491532571e-16
+      },
+      "std": {
+        "real": 0.015595127444444511,
+        "generated": 0.015597549388664773,
+        "relative_error": 0.0001553013409707249
+      },
+      "skew": {
+        "real": 0.28746008113411026,
+        "generated": 0.15210034237842907,
+        "relative_error": 0.4708818635775828
+      },
+      "kurtosis": {
+        "real": 9.274317347455426,
+        "generated": -1.0409679588960756,
+        "relative_error": 1.1122420033503015
+      }
+    }
+  },
+  "score_components": {
+    "kl_divergence": 0,
+    "wasserstein": 95.40773238559001,
+    "volatility_clustering": 100,
+    "tail_risk": 0,
+    "leverage_effect": 100,
+    "autocorrelation": 0
+  },
+  "overall_score": 54.081546477118,
+  "targets_met": {
+    "kl_divergence": "False",
+    "wasserstein_distance": "True",
+    "financial_properties": false
+  },
+  "summary": {
+    "score": 54.081546477118,
+    "grade": "Fair",
+    "recommendation": "Significant improvements required"
+  }
+}

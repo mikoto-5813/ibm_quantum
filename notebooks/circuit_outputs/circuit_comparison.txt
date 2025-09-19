@@ -1,0 +1,17 @@
+qGAN CIRCUIT COMPARISON - VERSIONS 1 TO 5
+================================================================================
+
+Version    Qubits   Depth    Params   Innovation                    
+--------------------------------------------------------------------------------
+V1         4        7        16       Foundation HEA                
+V2         6        17       47       Parameterized 2-qubit gates   
+V3         8        40       144      WGAN-GP + 8 qubits            
+V4         8        40       144      Tail risk focus               
+V5         8        93       507      Financial-specific layers     
+
+================================================================================
+Key Architectural Evolution:
+V1 → V2: Added parameterized two-qubit gates (RXX, RZZ)
+V2 → V3: Scaled to 8 qubits, introduced WGAN-GP
+V3 → V4: Enhanced tail risk modeling and sampling
+V4 → V5: Financial-specific circuit architecture

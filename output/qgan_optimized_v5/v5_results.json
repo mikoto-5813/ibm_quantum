@@ -1,0 +1,137 @@
+{
+  "config": {
+    "num_qubits": 8,
+    "circuit_depth": 5,
+    "backend": "aer_simulator",
+    "shots": 2048,
+    "adaptive_depth": true,
+    "financial_encoding": true,
+    "latent_dim": 8,
+    "output_dim": 12,
+    "discriminator_hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "batch_size": 64,
+    "learning_rate_g": 0.0001,
+    "learning_rate_d": 5e-05,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "epochs": 500,
+    "eval_interval": 5,
+    "lambda_gp": 10.0,
+    "lambda_fm": 0.2,
+    "lambda_tail": 0.15,
+    "lambda_extreme": 0.05,
+    "lambda_correlation": 0.1,
+    "use_adaptive_weights": true,
+    "n_critic": 5,
+    "tail_percentiles": [
+      1,
+      5,
+      95,
+      99
+    ],
+    "tail_weight": 0.3,
+    "use_tail_sampling": true,
+    "adaptive_sampling": true,
+    "use_spectral_norm": true,
+    "use_attention": false,
+    "dropout_rate": 0.3,
+    "max_training_hours": 4.0,
+    "early_stopping_patience": 20,
+    "target_kl": 0.05,
+    "target_wasserstein": 0.1,
+    "target_tail_error": 0.05,
+    "clip_value": 3.0,
+    "output_dir": "../output/qgan_optimized_v5"
+  },
+  "training_time_hours": 4.089414298335711,
+  "epochs_completed": 9,
+  "circuit_info": {
+    "num_qubits": 8,
+    "circuit_depth": 15,
+    "total_parameters": 507,
+    "quantum_feature_dim": 45,
+    "backend": "AerSimulator('aer_simulator_statevector')",
+    "shots": 2048,
+    "gates_per_layer": "Single: 16, Two-qubit: varies",
+    "entanglement_pattern": "Parameterized (RXX/RZZ with learnable angles)",
+    "circuit_type": "Financial-Specific HEA",
+    "adaptive_depth": true,
+    "financial_encoding": true,
+    "layer_types": [
+      "Global Correlations (RXX)",
+      "Local Correlations (RZZ)",
+      "Tail Risk (CP, CRZ)",
+      "Volatility (RYY)",
+      "Mixed Patterns"
+    ],
+    "optimization": "Designed for financial time series generation"
+  },
+  "circuit_analysis": {
+    "num_parameters": 507,
+    "circuit_depth": 145,
+    "num_gates": 516,
+    "num_cnot_equiv": 0,
+    "num_parameterized_gates": 507,
+    "gate_distribution": {
+      "ry": 136,
+      "rz": 128,
+      "crz": 11,
+      "rxx": 63,
+      "rzz": 62,
+      "cp": 7,
+      "ryy": 56,
+      "crx": 44
+    }
+  },
+  "final_metrics": {
+    "kl_divergence": 0.3873790811825159,
+    "js_divergence": 0.3744950680004519,
+    "wasserstein_distance": 0.18806564465142012,
+    "tail_error": 0.3389996575738064,
+    "composite_score": 0.334156101532628
+  },
+  "best_metrics": {
+    "kl": 0.6138999858796135,
+    "wasserstein": 0.22479255987409852,
+    "tail_error": 0.42104283563823913,
+    "epoch": 5
+  },
+  "tail_metrics": {
+    "real": {
+      "var_1": -0.9434616565704346,
+      "var_5": -0.5727736353874207,
+      "var_95": 0.5331187844276428,
+      "var_99": 0.9339454770088196,
+      "cvar_5": -0.794106125831604,
+      "cvar_95": 0.7622419595718384,
+      "kurtosis": 4.687436580657959,
+      "skewness": -0.1432333141565323
+    },
+    "synthetic": {
+      "var_1": -0.9085891246795654,
+      "var_5": -0.7868185043334961,
+      "var_95": 0.8023128509521484,
+      "var_99": 0.9244098663330078,
+      "cvar_5": -0.8635426759719849,
+      "cvar_95": 0.878200352191925,
+      "kurtosis": 1.9837725162506104,
+      "skewness": 0.031570207327604294
+    }
+  },
+  "improvements_vs_v4": {
+    "kl": -47.292426305139124,
+    "wasserstein": -51.665842460822674,
+    "tail_error": -61.428408368479246
+  },
+  "targets_achieved": {
+    "kl_divergence": "False",
+    "wasserstein_distance": "False",
+    "tail_error": "False"
+  },
+  "timestamp": "2025-06-25T17:38:43.909571"
+}

@@ -1,0 +1,54 @@
+# 1. Install Python 3.9+ before running pip install -r requirements.txt
+# 2. For GPU support with PyTorch, install appropriate CUDA version
+# 3. D-Wave Ocean SDK requires free D-Wave account for cloud access
+# 4. Some quantum simulators may require additional system dependencies
+# 5. For Apple Silicon Macs, some packages may need conda installation
+
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+qiskit>=0.45.0
+qiskit-aer>=0.13.0
+qiskit-ibm-runtime>=0.17.0
+qiskit-machine-learning>=0.7.0
+pennylane>=0.32.0
+cirq>=1.2.0
+dwave-ocean-sdk>=6.0.0
+dimod>=0.12.0
+torch>=2.0.0
+torchvision>=0.15.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+yfinance>=0.2.18
+fredapi>=0.5.0
+empyrical>=0.5.5
+arch>=5.3.0
+cvxpy>=1.4.0
+deap>=1.3.0
+h5py>=3.9.0
+pyarrow>=13.0.0
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+pymongo>=4.0.0
+tqdm>=4.66.0
+pyyaml>=6.0
+joblib>=1.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+streamlit>=1.28.0
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+ipykernel>=6.25.0
+nbformat>=5.9.0
+sphinx>=6.0.0
+nbsphinx>=0.9.0
+reportlab>=4.0.0
+psutil>=5.9.0
+gputil>=1.4.0
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+pylatexenc>=2.10.0

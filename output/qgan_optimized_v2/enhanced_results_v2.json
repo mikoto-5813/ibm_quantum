@@ -1,0 +1,53 @@
+{
+  "config": {
+    "num_qubits": 6,
+    "circuit_depth": 3,
+    "backend": "aer_simulator",
+    "shots": 1024,
+    "latent_dim": 6,
+    "discriminator_hidden": [
+      64,
+      32,
+      16
+    ],
+    "batch_size": 32,
+    "learning_rate_g": 0.0001,
+    "learning_rate_d": 5e-05,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "epochs": 150,
+    "early_stopping_patience": 20,
+    "use_enhanced_sampling": true,
+    "use_adaptive_noise": true,
+    "use_mixup": true,
+    "initial_noise": 0.1,
+    "max_training_hours": 9.5,
+    "checkpoint_interval": 10,
+    "output_dir": "../output/qgan_optimized_v2"
+  },
+  "training_time_hours": 0.46245713584952886,
+  "epochs_completed": 47,
+  "final_metrics": {
+    "kl_divergence": 10.370942954092495,
+    "js_divergence": 0.6302152446337428,
+    "wasserstein_distance": 0.2713027209923855,
+    "composite_score": 0.2558714425445019,
+    "generator_loss": 0.6998612557586871,
+    "discriminator_loss": 0.708641254901886
+  },
+  "improvements": {
+    "vs_original": {
+      "kl": -97.25715665668098,
+      "wass": 69.05215668915177
+    },
+    "vs_v1": {
+      "kl": 46.17444923177113,
+      "wass": 47.50598441402222
+    }
+  },
+  "targets_achieved": {
+    "kl_divergence": false,
+    "wasserstein_distance": false,
+    "time_constraint": true
+  }
+}

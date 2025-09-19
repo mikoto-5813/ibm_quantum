@@ -1,0 +1,201 @@
+{
+  "optimization_date": "2025-06-26T19:00:58.781739",
+  "version": "v2_hybrid",
+  "configuration": {
+    "assets": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "JPM",
+      "JNJ",
+      "V",
+      "PG",
+      "UNH",
+      "NVDA"
+    ],
+    "constraints": {
+      "budget": 1.0,
+      "cardinality": 5,
+      "min_weight": 0.05,
+      "max_weight": 0.3,
+      "transaction_cost": 0.001
+    },
+    "optimization": {
+      "objective": "sharpe_ratio",
+      "risk_free_rate": 0.02,
+      "lookback_window": 252,
+      "expected_returns_method": "shrinkage",
+      "covariance_method": "ledoit_wolf",
+      "risk_aversion": 2.0
+    },
+    "qubo": {
+      "num_bits": 3,
+      "use_log_scale": true,
+      "adaptive_penalties": true
+    },
+    "hybrid": {
+      "use_warm_start": true,
+      "num_reads": 100,
+      "refinement_iterations": 5,
+      "annealing_time": 20
+    },
+    "backtest": {
+      "start_date": "2019-01-01",
+      "end_date": "2020-12-31",
+      "initial_capital": 1000000,
+      "slippage": 0.0005
+    }
+  },
+  "available_assets": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "JPM",
+    "JNJ",
+    "V",
+    "PG",
+    "UNH"
+  ],
+  "optimization_results": {
+    "hybrid_quantum": {
+      "weights": [
+        0.19047979070349574,
+        0.19047979070349574,
+        0.19047979070349574,
+        0.19047979070349574,
+        0.23808083718601702,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sharpe_ratio": 0.18458226499617933,
+      "return": 0.06394668564041454,
+      "risk": 0.23808725958219332,
+      "computation_time": 16.29063606262207,
+      "metadata": {
+        "num_assets": 9,
+        "active_assets": "5",
+        "max_weight": 0.23808083718601702,
+        "min_weight": 0.19047979070349574,
+        "classical_sharpe": 0.2686121354306071,
+        "quantum_sharpe": 0.1820895707824971,
+        "refinement_iterations": 5,
+        "discretization_bits": 3,
+        "constraint_violations": {
+          "budget": 1.1102230246251565e-16,
+          "position": [],
+          "cardinality": 0
+        }
+      }
+    },
+    "comparison": {
+      "Sharpe Ratio": {
+        "Hybrid Quantum": 0.18458226499617933,
+        "Markowitz": 0.2686121354306071,
+        "HRP": 0.23034650211050836
+      },
+      "Return": {
+        "Hybrid Quantum": 0.06394668564041454,
+        "Markowitz": 0.06312272156293017,
+        "HRP": 0.0635481146924061
+      },
+      "Risk": {
+        "Hybrid Quantum": 0.23808725958219332,
+        "Markowitz": 0.1605389923794803,
+        "HRP": 0.18905481217819384
+      },
+      "Active Assets": {
+        "Hybrid Quantum": 5,
+        "Markowitz": 9,
+        "HRP": 9
+      },
+      "Time (s)": {
+        "Hybrid Quantum": 16.29063606262207,
+        "Markowitz": 0.007266998291015625,
+        "HRP": 0.0004558563232421875
+      }
+    },
+    "in_sample_improvement": -31.28297621390822
+  },
+  "backtest_results": {
+    "period": "2019-01-02 to 2020-12-30",
+    "performance": {
+      "Total Return": {
+        "Hybrid Quantum": 0.4203,
+        "Markowitz": 0.2178,
+        "HRP": 0.3144,
+        "Equal Weight": 0.3144
+      },
+      "CAGR": {
+        "Hybrid Quantum": 0.4223,
+        "Markowitz": 0.2188,
+        "HRP": 0.3158,
+        "Equal Weight": 0.3158
+      },
+      "Sharpe Ratio": {
+        "Hybrid Quantum": 1.0877,
+        "Markowitz": 0.713,
+        "HRP": 0.9139,
+        "Equal Weight": 0.9139
+      },
+      "Max Drawdown": {
+        "Hybrid Quantum": -0.2862,
+        "Markowitz": -0.2877,
+        "HRP": -0.2961,
+        "Equal Weight": -0.2961
+      },
+      "Volatility": {
+        "Hybrid Quantum": 0.3714,
+        "Markowitz": 0.3274,
+        "HRP": 0.3469,
+        "Equal Weight": 0.3469
+      },
+      "VaR 95%": {
+        "Hybrid Quantum": -0.0364,
+        "Markowitz": -0.0279,
+        "HRP": -0.034,
+        "Equal Weight": -0.034
+      },
+      "CVaR 95%": {
+        "Hybrid Quantum": -0.0568,
+        "Markowitz": -0.0505,
+        "HRP": -0.0535,
+        "Equal Weight": -0.0535
+      },
+      "Calmar Ratio": {
+        "Hybrid Quantum": 1.4815,
+        "Markowitz": 0.881,
+        "HRP": 1.1385,
+        "Equal Weight": 1.1385
+      },
+      "Sortino Ratio": {
+        "Hybrid Quantum": 1.06,
+        "Markowitz": 0.7223,
+        "HRP": 0.905,
+        "Equal Weight": 0.905
+      },
+      "Avg Turnover": {
+        "Hybrid Quantum": 0.1771,
+        "Markowitz": 0.1716,
+        "HRP": 0.1787,
+        "Equal Weight": 0.1787
+      },
+      "Transaction Costs": {
+        "Hybrid Quantum": 0.0022,
+        "Markowitz": 0.0021,
+        "HRP": 0.0022,
+        "Equal Weight": 0.0022
+      },
+      "Final Value": {
+        "Hybrid Quantum": 1420337.8899,
+        "Markowitz": 1217837.1621,
+        "HRP": 1314350.3929,
+        "Equal Weight": 1314350.3929
+      }
+    },
+    "out_of_sample_improvement": 52.55259467040673
+  }
+}

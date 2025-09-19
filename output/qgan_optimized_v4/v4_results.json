@@ -1,0 +1,114 @@
+{
+  "config": {
+    "num_qubits": 8,
+    "circuit_depth": 5,
+    "backend": "aer_simulator",
+    "shots": 2048,
+    "latent_dim": 8,
+    "output_dim": 12,
+    "discriminator_hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "batch_size": 64,
+    "learning_rate_g": 0.0002,
+    "learning_rate_d": 0.0001,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "epochs": 300,
+    "eval_interval": 5,
+    "lambda_gp": 10.0,
+    "lambda_fm": 0.5,
+    "lambda_tail": 1.0,
+    "lambda_extreme": 0.5,
+    "n_critic": 5,
+    "tail_percentiles": [
+      1,
+      5,
+      95,
+      99
+    ],
+    "tail_weight": 0.3,
+    "use_tail_sampling": true,
+    "adaptive_sampling": true,
+    "use_spectral_norm": true,
+    "use_attention": false,
+    "dropout_rate": 0.3,
+    "max_training_hours": 3.0,
+    "early_stopping_patience": 15,
+    "target_kl": 0.05,
+    "target_wasserstein": 0.1,
+    "target_tail_error": 0.05,
+    "clip_value": 3.0,
+    "output_dir": "../output/qgan_optimized_v4"
+  },
+  "training_time_hours": 3.11242423441675,
+  "epochs_completed": 31,
+  "final_metrics": {
+    "kl_divergence": 0.2628041033562458,
+    "js_divergence": 0.29703803953612967,
+    "wasserstein_distance": 0.12385135496435108,
+    "tail_error": 0.21037973650091324,
+    "composite_score": 0.3473541949892337,
+    "generator_loss": 4.782723180791165,
+    "discriminator_loss": -0.002873438723543858,
+    "tail_risk_loss": 3.944277004992708,
+    "extreme_loss": 2.779659885675349
+  },
+  "best_metrics": {
+    "kl": 0.49399697156638994,
+    "wasserstein": 0.16062393045835596,
+    "tail_error": 0.3166303779805221,
+    "epoch": 20
+  },
+  "tail_metrics": {
+    "real": {
+      "var_1": -0.9434616565704346,
+      "var_5": -0.5727736353874207,
+      "var_95": 0.5331187844276428,
+      "var_99": 0.9339454770088196,
+      "cvar_5": -0.794106125831604,
+      "cvar_95": 0.7622419595718384,
+      "kurtosis": 4.687436580657959,
+      "skewness": -0.1432333141565323
+    },
+    "synthetic": {
+      "var_1": -0.8448107242584229,
+      "var_5": -0.6971356868743896,
+      "var_95": 0.6838108897209167,
+      "var_99": 0.8423211574554443,
+      "cvar_5": -0.7910758256912231,
+      "cvar_95": 0.7807188034057617,
+      "kurtosis": 2.230944871902466,
+      "skewness": -0.0006132069393061101
+    },
+    "hybrid": {
+      "var_1": -0.9434616565704346,
+      "var_5": -0.5981876850128174,
+      "var_95": 0.5466876029968262,
+      "var_99": 0.9355854392051697,
+      "cvar_5": -0.7962639927864075,
+      "cvar_95": 0.7579183578491211,
+      "kurtosis": 3.7701945304870605,
+      "skewness": -0.08183509111404419
+    }
+  },
+  "improvements_vs_v3": {
+    "kl": 9.998594741011699,
+    "wasserstein": -74.43852811880436
+  },
+  "targets_achieved": {
+    "kl_divergence": "False",
+    "wasserstein_distance": "False",
+    "tail_error": "False",
+    "time_constraint": false
+  },
+  "hybrid_data_performance": {
+    "kl_divergence": 0.023902366751393428,
+    "wasserstein_distance": 0.029721387324206615,
+    "tail_error": 0.08092281642751693
+  },
+  "timestamp": "2025-06-24T20:59:14.667252"
+}

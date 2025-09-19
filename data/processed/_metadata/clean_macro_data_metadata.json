@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-07-11T04:03:05.396378",
+  "row_count": 4230,
+  "columns": [
+    "UNRATE",
+    "CPIAUCSL",
+    "GDP",
+    "FEDFUNDS",
+    "M2SL",
+    "INDPRO",
+    "HOUST",
+    "T10Y2Y",
+    "DCOILWTICO"
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "optimization_date": "2025-06-26T18:41:41.358665",
+  "configuration": {
+    "assets": [
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "NVDA",
+      "JPM",
+      "BAC",
+      "V",
+      "MA",
+      "JNJ",
+      "PFE",
+      "UNH",
+      "MRK",
+      "XOM",
+      "CVX",
+      "PG",
+      "KO",
+      "WMT",
+      "BA"
+    ],
+    "constraints": {
+      "budget": 1.0,
+      "cardinality": 10,
+      "min_weight": 0.0,
+      "max_weight": 0.2,
+      "sector_limit": 0.3,
+      "transaction_cost": 0.001,
+      "min_trade_size": 0.001
+    },
+    "optimization": {
+      "objective": "sharpe_ratio",
+      "risk_free_rate": 0.02,
+      "lookback_window": 252,
+      "expected_returns_method": "shrinkage",
+      "covariance_method": "ledoit_wolf",
+      "rebalance_frequency": "monthly"
+    },
+    "qubo": {
+      "num_bits": 3,
+      "penalty_budget": 100.0,
+      "penalty_cardinality": 50.0,
+      "penalty_position": 20.0,
+      "penalty_sector": 30.0
+    },
+    "dwave": {
+      "solver_type": "hybrid",
+      "num_reads": 1000,
+      "chain_strength": 2.0,
+      "annealing_time": 50
+    },
+    "backtest": {
+      "start_date": "2019-01-01",
+      "end_date": "2020-12-31",
+      "initial_capital": 1000000,
+      "slippage": 0.0005
+    }
+  },
+  "available_assets": [
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "JPM",
+    "BAC",
+    "V",
+    "MA",
+    "JNJ",
+    "PFE",
+    "UNH",
+    "MRK",
+    "XOM",
+    "PG",
+    "KO",
+    "WMT",
+    "BA"
+  ],
+  "optimization_results": {
+    "quantum_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quantum_portfolio": {
+      "Weight": {},
+      "Allocation (%)": {}
+    },
+    "performance_comparison": {
+      "Return": {
+        "Markowitz": 0.0467,
+        "HRP": 0.0454,
+        "Genetic Algorithm": 0.0454,
+        "Quantum Annealing": NaN
+      },
+      "Risk": {
+        "Markowitz": 0.1425,
+        "HRP": 0.1823,
+        "Genetic Algorithm": 0.1823,
+        "Quantum Annealing": NaN
+      },
+      "Sharpe Ratio": {
+        "Markowitz": 0.1877,
+        "HRP": 0.1391,
+        "Genetic Algorithm": 0.1391,
+        "Quantum Annealing": NaN
+      },
+      "Diversification Ratio": {
+        "Markowitz": 1.4233,
+        "HRP": 1.4549,
+        "Genetic Algorithm": 1.4549,
+        "Quantum Annealing": NaN
+      },
+      "Num Assets": {
+        "Markowitz": 12.0,
+        "HRP": 19.0,
+        "Genetic Algorithm": 19.0,
+        "Quantum Annealing": 0.0
+      },
+      "HHI": {
+        "Markowitz": 0.1495,
+        "HRP": 0.0526,
+        "Genetic Algorithm": 0.0526,
+        "Quantum Annealing": NaN
+      },
+      "Max Weight": {
+        "Markowitz": 0.2,
+        "HRP": 0.0526,
+        "Genetic Algorithm": 0.0526,
+        "Quantum Annealing": NaN
+      },
+      "Min Weight": {
+        "Markowitz": 0.0009,
+        "HRP": 0.0526,
+        "Genetic Algorithm": 0.0526,
+        "Quantum Annealing": 0.0
+      }
+    },
+    "timing_comparison": {
+      "Time (seconds)": {
+        "Markowitz": 0.011980056762695312,
+        "HRP": 0.0006799697875976562,
+        "Genetic Algorithm": 0.002050161361694336,
+        "Quantum Annealing": 625.6058990955353
+      },
+      "Speedup vs Markowitz": {
+        "Markowitz": 1.0,
+        "HRP": 17.61851332398317,
+        "Genetic Algorithm": 5.843470170950111,
+        "Quantum Annealing": 1.9149526531024377e-05
+      }
+    },
+    "sharpe_improvement": NaN,
+    "speedup_factor": 1.9149526531024377e-05
+  },
+  "backtest_results": {
+    "period": "2019-01-02 to 2020-12-30",
+    "performance": {
+      "Total Return": {
+        "Markowitz": 0.0881,
+        "HRP": 0.2775,
+        "Genetic Algorithm": 0.2775,
+        "Quantum Annealing": NaN
+      },
+      "CAGR": {
+        "Markowitz": 0.0885,
+        "HRP": 0.2788,
+        "Genetic Algorithm": 0.2788,
+        "Quantum Annealing": NaN
+      },
+      "Sharpe Ratio": {
+        "Markowitz": 0.3719,
+        "HRP": 0.8259,
+        "Genetic Algorithm": 0.8259,
+        "Quantum Annealing": 0.0
+      },
+      "Max Drawdown": {
+        "Markowitz": -0.2796,
+        "HRP": -0.3167,
+        "Genetic Algorithm": -0.3167,
+        "Quantum Annealing": NaN
+      },
+      "Volatility": {
+        "Markowitz": 0.3039,
+        "HRP": 0.3517,
+        "Genetic Algorithm": 0.3517,
+        "Quantum Annealing": NaN
+      },
+      "VaR 95%": {
+        "Markowitz": -0.0272,
+        "HRP": -0.033,
+        "Genetic Algorithm": -0.033,
+        "Quantum Annealing": NaN
+      },
+      "CVaR 95%": {
+        "Markowitz": -0.0471,
+        "HRP": -0.0551,
+        "Genetic Algorithm": -0.0551,
+        "Quantum Annealing": NaN
+      },
+      "Calmar Ratio": {
+        "Markowitz": 0.4756,
+        "HRP": 0.9802,
+        "Genetic Algorithm": 0.9802,
+        "Quantum Annealing": NaN
+      },
+      "Sortino Ratio": {
+        "Markowitz": 0.3881,
+        "HRP": 0.814,
+        "Genetic Algorithm": 0.814,
+        "Quantum Annealing": NaN
+      },
+      "Avg Turnover": {
+        "Markowitz": 0.1659,
+        "HRP": 0.1888,
+        "Genetic Algorithm": 0.1888,
+        "Quantum Annealing": 0.125
+      },
+      "Transaction Costs": {
+        "Markowitz": 0.002,
+        "HRP": 0.0023,
+        "Genetic Algorithm": 0.0023,
+        "Quantum Annealing": NaN
+      },
+      "Final Value": {
+        "Markowitz": 1088120.8637,
+        "HRP": 1277515.6956,
+        "Genetic Algorithm": 1277515.6956,
+        "Quantum Annealing": NaN
+      }
+    },
+    "out_of_sample_sharpe_improvement": -100.0
+  },
+  "risk_analysis": {
+    "risk_metrics": {
+      "mean_return": 0.0,
+      "volatility": 0.0,
+      "skewness": NaN,
+      "kurtosis": NaN,
+      "var_95": 0.0,
+      "cvar_95": 0.0,
+      "var_99": 0.0,
+      "cvar_99": 0.0,
+      "max_drawdown": 0.0,
+      "max_drawdown_duration": 0.0,
+      "sharpe_ratio": 0.0,
+      "calmar_ratio": Infinity,
+      "sortino_ratio": -15.874507866387539,
+      "omega_ratio": Infinity,
+      "tail_ratio": Infinity
+    },
+    "risk_contributions": {
+      "Risk Contribution": {},
+      "Weight": {},
+      "Risk/Weight": {}
+    }
+  },
+  "targets_achieved": {
+    "sharpe_improvement_10pct": "False",
+    "computation_time_reduction_5x": false
+  }
+}

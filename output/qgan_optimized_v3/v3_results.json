@@ -1,0 +1,71 @@
+{
+  "config": {
+    "num_qubits": 8,
+    "circuit_depth": 5,
+    "backend": "aer_simulator",
+    "shots": 2048,
+    "latent_dim": 8,
+    "output_dim": 12,
+    "discriminator_hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "batch_size": 64,
+    "learning_rate_g": 0.0002,
+    "learning_rate_d": 0.0001,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "epochs": 300,
+    "eval_interval": 5,
+    "lambda_gp": 10.0,
+    "lambda_fm": 0.1,
+    "n_critic": 5,
+    "use_spectral_norm": "True",
+    "use_attention": "False",
+    "dropout_rate": 0.3,
+    "max_training_hours": 3.0,
+    "output_dir": "../output/qgan_optimized_v3"
+  },
+  "training_time_hours": 3.045349363088608,
+  "epochs_completed": 52,
+  "final_metrics": {
+    "kl_divergence": 0.29225236207429944,
+    "js_divergence": 0.2532999820182294,
+    "wasserstein_distance": 0.07138551904886134,
+    "composite_score": 0.3690591198420063,
+    "generator_loss": -0.37093667654280965,
+    "discriminator_loss": -0.02046685370993107,
+    "gradient_penalty": 0.2801240950188738,
+    "feature_matching": 0.003915275281116842
+  },
+  "best_metrics": {
+    "kl_divergence": 0.48591696683814406,
+    "wasserstein_distance": 0.11531101736863533
+  },
+  "improvements_vs_v2": {
+    "kl": 96.79961372198139,
+    "wasserstein": 72.21520881787097
+  },
+  "targets_achieved": {
+    "kl_divergence": false,
+    "wasserstein_distance": true,
+    "time_constraint": false
+  },
+  "statistical_analysis": {
+    "real_data": {
+      "mean": 0.015995757654309273,
+      "std": 0.44587820768356323,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "synthetic_data": {
+      "mean": 0.010328931733965874,
+      "std": 0.44360917806625366,
+      "min": -0.9969139695167542,
+      "max": 0.9848727583885193
+    }
+  },
+  "timestamp": "2025-06-22T02:40:21.907043"
+}

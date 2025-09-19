@@ -1,0 +1,42 @@
+{
+  "qgan_config": {
+    "num_qubits": 4,
+    "circuit_depth": 2,
+    "backend": "ibmq_qasm_simulator",
+    "shots": 1024,
+    "latent_dim": 4,
+    "discriminator_hidden": [
+      8,
+      4
+    ],
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epochs": 150,
+    "early_stopping_patience": 20,
+    "lr_schedule_step": 10000,
+    "output_dir": "../output/qgan"
+  },
+  "training_results": {
+    "final_generator_loss": 0.8379872236335487,
+    "final_discriminator_loss": 0.6378926779094495,
+    "training_time": 1163.9667739868164,
+    "epochs_trained": 35
+  },
+  "evaluation_results": {
+    "kl_divergence": 5.257575231530741,
+    "wasserstein_distance": 0.876644981651346,
+    "composite_score": 0.19407239735581186
+  },
+  "comparison_results": {
+    "qgan_kl": 5.257575231530741,
+    "qgan_wasserstein": 0.876644981651346,
+    "qgan_composite": 0.19407239735581186
+  },
+  "targets_met": {
+    "kl_divergence": false,
+    "wasserstein_distance": false,
+    "composite_score": false
+  }
+}

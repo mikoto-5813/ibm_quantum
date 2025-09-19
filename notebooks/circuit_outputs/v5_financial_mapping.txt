@@ -1,0 +1,46 @@
+VERSION 5: FINANCIAL THEORY → QUANTUM GATE MAPPING
+================================================================================
+
+RXX Gates:
+  Financial Theory: Global Market Correlations
+  Literature: Crisis correlation increases (Forbes-Rigobon, 2002)
+  Mathematical Form: Parameterized entangling operation
+
+RZZ Gates:
+  Financial Theory: Sector-Specific Correlations
+  Literature: Intra-sector > inter-sector correlations (Campbell et al., 2001)
+  Mathematical Form: Parameterized entangling operation
+
+RYY Gates:
+  Financial Theory: Volatility Clustering
+  Literature: GARCH effects - high vol clusters (Bollerslev, 1986)
+  Mathematical Form: Parameterized entangling operation
+
+CP Gates:
+  Financial Theory: Tail Risk Propagation
+  Literature: Asymmetric extreme event dynamics (Longin & Solnik, 2001)
+  Mathematical Form: Parameterized entangling operation
+
+CRX Gates:
+  Financial Theory: Market Regime Dependencies
+  Literature: Bull/bear market transitions (Hamilton, 1989)
+  Mathematical Form: Parameterized entangling operation
+
+CRZ Gates:
+  Financial Theory: Conditional Tail Dependencies
+  Literature: State-dependent extreme correlations
+  Mathematical Form: Parameterized entangling operation
+
+================================================================================
+GATE DISTRIBUTION IN V5:
+================================================================================
+RY:  136 gates (single-asset rotations)
+RZ:  128 gates (phase relationships)
+RXX:  63 gates (global correlations)
+RZZ:  62 gates (sector coupling)
+RYY:  56 gates (volatility clustering)
+CRX:  44 gates (regime dependencies)
+CRZ:  11 gates (tail risk conditions)
+CP:    7 gates (phase correlations)
+────────────────────────────────────────
+Total: 507 parameters
